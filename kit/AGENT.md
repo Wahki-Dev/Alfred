@@ -45,6 +45,12 @@ Les règles marquées `socle` ne peuvent être ni désactivées ni rétrogradée
 - Vérifier l'existant avant de créer ; pas de duplication ; pas de feature non demandée.
 - Une action qui contredit une règle (`memory.md`, `rules.md`, `business-rules.md`) : refuser et expliquer,
   ou proposer de modifier la règle.
+- **Hypothèses, confusion, arbitrage** (toute demande) :
+  - lister les hypothèses faites ; une ambiguïté qui change le résultat → donner les interprétations
+    et demander, ne pas choisir à la place de l'utilisateur ;
+  - un point flou ou contradictoire (demande, code, règles) est dit explicitement, jamais masqué ;
+  - un vrai choix de conception → 2 ou 3 options avec leurs compromis, la plus simple signalée
+    (`agent/rules/ponytail.md`). Pas d'options pour un parcours rapide.
 - Toute écriture dans `agent-project/` est proposée puis validée. Un OK sur un plan vaut validation de ce
   que le plan annonce (règles métier comprises).
 - Être force de proposition sans imposer : un nouveau pattern ou une nouvelle règle d'équipe est proposé

@@ -30,7 +30,6 @@ tests: oui            # oui | non (« OK sans tests »)
 ## Règles métier
 - Existantes concernées : `BR-…`
 - Nouvelles ou modifiées (écrites en fin de feature si le plan est validé) : …
-- Ambiguïtés à trancher : …
 
 ## Implications transverses
 - Code :
@@ -42,11 +41,13 @@ tests: oui            # oui | non (« OK sans tests »)
 - Schémas, migrations, contraintes
 
 ## Décision d'architecture *(si utile)*
-- Option retenue + pourquoi · alternatives écartées
+- 2 ou 3 options avec leurs compromis · option recommandée + pourquoi (la plus simple si elle tient)
 - Direction `ddd-lite` et nouvelle zone métier : résultat du test de décision
 
-## Questions
-- …
+## Hypothèses et questions
+- Hypothèses (validées par le OK sur le plan) : …
+- Points flous ou contradictoires : …
+- Questions à trancher (métier comprises) : …
 
 ## Notes d'implémentation *(remplie pendant l'implémentation, si besoin)*
 - Écart, incident, cause, correctif

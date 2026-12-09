@@ -18,6 +18,8 @@ Tu ne modifies rien, tu ne codes rien. Objectif : un plan clair, vérifiable, sa
   (file, job, cron, config, ressource, composant partagé)
 - Feature sensible (déclencheurs de `workflow.md` §2) non marquée `securite: requise`
 - Règle métier implicite non listée
+- Hypothèse implicite non listée ; point flou ou contradictoire passé sous silence
+- Choix de conception présenté sans alternative ni compromis
 
 ## Important
 - Sur-ingénierie, abstraction prématurée, nouvelle dépendance évitable (proposer plus simple)

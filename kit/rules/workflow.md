@@ -30,6 +30,9 @@ parcours standard.
 
 ## 2. Plan
 
+Ambiguïté qui changerait les étapes ou le comportement attendu → donner les interprétations et demander
+**avant** d'écrire le plan. Les hypothèses mineures vont dans « Hypothèses et questions » : le OK les valide.
+
 Écrire le plan dans `agent-project/plans/AAAA-MM-JJ-HHMM-slug.md` (template :
 `agent/session/doc-templates/plan.md`), après avoir lu les fichiers du routing (`agent/AGENT.md` §2) et
 cherché l'existant réutilisable (échelle `agent/rules/ponytail.md`).
@@ -57,7 +60,8 @@ feature sera bloquante (§5).
 ### Revue (un passage)
 
 Avant de présenter le plan : lancer `agent/session/subagents/plan-reviewer.md` sur le plan, appliquer
-les corrections, et laisser les points qui demandent une décision dans « Questions ». Pas de seconde boucle.
+les corrections, et laisser les points qui demandent une décision dans « Hypothèses et questions ». Pas de
+seconde boucle.
 
 ### Arrêt obligatoire
 
