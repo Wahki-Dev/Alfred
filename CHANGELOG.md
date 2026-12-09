@@ -2,7 +2,7 @@
 
 Format : une section par version publiée (tag git `vX.Y.Z`), la plus récente en haut.
 
-## [Non publié]
+## [1.1.0] — 2026-12-09
 
 **Comportement de l'agent**
 - Nouveau non-négociable « Hypothèses, confusion, arbitrage » (`AGENT.md`) : hypothèses listées,
