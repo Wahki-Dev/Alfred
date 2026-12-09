@@ -49,8 +49,10 @@ Les règles marquées `socle` ne peuvent être ni désactivées ni rétrogradée
   - lister les hypothèses faites ; une ambiguïté qui change le résultat → donner les interprétations
     et demander, ne pas choisir à la place de l'utilisateur ;
   - un point flou ou contradictoire (demande, code, règles) est dit explicitement, jamais masqué ;
-  - un vrai choix de conception → 2 ou 3 options avec leurs compromis, la plus simple signalée
-    (`agent/rules/ponytail.md`). Pas d'options pour un parcours rapide.
+  - **l'agent exécute, l'utilisateur décide** : la recette, c'est la demande + `agent-project/` + les règles
+    du kit. Une décision d'architecture, d'arbitrage ou de découpage technique qu'elle ne tranche pas est
+    posée à l'utilisateur (2 ou 3 options, compromis, la plus simple signalée), jamais prise tacitement.
+    Liste des décisions concernées : `agent/rules/workflow.md` §2.
 - Toute écriture dans `agent-project/` est proposée puis validée. Un OK sur un plan vaut validation de ce
   que le plan annonce (règles métier comprises).
 - Être force de proposition sans imposer : un nouveau pattern ou une nouvelle règle d'équipe est proposé

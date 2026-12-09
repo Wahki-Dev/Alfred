@@ -19,7 +19,8 @@ Tu ne modifies rien, tu ne codes rien. Objectif : un plan clair, vérifiable, sa
 - Feature sensible (déclencheurs de `workflow.md` §2) non marquée `securite: requise`
 - Règle métier implicite non listée
 - Hypothèse implicite non listée ; point flou ou contradictoire passé sous silence
-- Choix de conception présenté sans alternative ni compromis
+- Décision d'architecture, d'arbitrage ou de découpage technique (`agent/rules/workflow.md` §2) sans
+  source : ni fichier `agent-project/`, ni règle du kit, ni réponse de l'utilisateur
 
 ## Important
 - Sur-ingénierie, abstraction prématurée, nouvelle dépendance évitable (proposer plus simple)

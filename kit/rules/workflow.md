@@ -30,8 +30,27 @@ parcours standard.
 
 ## 2. Plan
 
-Ambiguïté qui changerait les étapes ou le comportement attendu → donner les interprétations et demander
-**avant** d'écrire le plan. Les hypothèses mineures vont dans « Hypothèses et questions » : le OK les valide.
+### Questions avant le plan
+
+Après lecture des fichiers du routing, et **avant** d'écrire le plan, poser à l'utilisateur, en un seul
+message :
+- chaque ambiguïté qui changerait les étapes ou le comportement attendu (interprétations possibles) ;
+- chaque décision que la recette (demande, `agent-project/`, règles du kit) ne tranche pas, avec 2 ou 3
+  options, leurs compromis et la plus simple signalée (`agent/rules/ponytail.md`) :
+  - nouvelle structure : couche, module, zone, emplacement du code qu'aucun pattern existant ne couvre ;
+  - nouveau pattern ou écart avec `agent-project/architecture.md` ;
+  - modèle de données : nouvelle entité, relation, changement de schéma ;
+  - contrat : forme d'une API, d'un événement, d'une interface publique ;
+  - arbitrage avec compromis : synchrone ou asynchrone, stockage, cache, nouvelle dépendance.
+
+Ne sont pas des décisions à poser : appliquer un pattern documenté, l'échelle ponytail, le nommage local,
+l'implémentation interne d'une fonction, l'ordre des étapes. Aucune question → écrire le plan directement.
+
+Chaque réponse structurante est proposée pour `agent-project/architecture.md` (ou `memory.md`) dans le
+plan : écrite en fin de feature avec le OK, elle ne sera plus reposée. Les hypothèses mineures vont dans
+« Hypothèses et questions » du plan : le OK les valide.
+
+### Rédaction
 
 Écrire le plan dans `agent-project/plans/AAAA-MM-JJ-HHMM-slug.md` (template :
 `agent/session/doc-templates/plan.md`), après avoir lu les fichiers du routing (`agent/AGENT.md` §2) et
@@ -85,8 +104,8 @@ Après le OK, passer le plan à `statut: en_cours` et enchaîner les étapes san
 2. Écrire les tests prévus (sauf `tests: non`) et lancer les commandes de vérification déclarées dans
    `memory.md` ; corriger jusqu'au vert, ou signaler ce qui reste rouge.
 3. Cocher l'étape dans le plan.
-4. Impact (code, asynchrone, exploitation, infrastructure) ou règle métier absent du plan → s'arrêter,
-   compléter le plan, attendre l'accord sur cet écart.
+4. Impact (code, asynchrone, exploitation, infrastructure), règle métier ou décision (§2 « Questions avant
+   le plan ») absent du plan → s'arrêter, compléter le plan, attendre l'accord sur cet écart.
 5. Incident ou écart notable → une ligne dans « Notes d'implémentation » du plan.
 
 Pas de relecture complète des fichiers projet entre deux étapes : ils sont déjà en contexte.
@@ -111,8 +130,9 @@ Déclenchée automatiquement après la dernière étape, ou par « termine la fe
    ne passe pas `terminé`.
 4. **Conformité au plan** : chaque étape cochée et réellement faite, rien d'oublié, rien hors périmètre
    sans accord.
-5. **Règles métier** : écrire dans `agent-project/business-rules.md` celles validées avec le plan
-   (`agent/blueprints/business-rules.blueprint.md`).
+5. **Règles métier et décisions** : écrire dans `agent-project/business-rules.md` celles validées avec le
+   plan (`agent/blueprints/business-rules.blueprint.md`), et dans `agent-project/architecture.md` (ou
+   `memory.md`) les décisions que le plan annonce.
 6. **Roadmap** (si `agent-project/roadmap.md` existe) : `agent/session/subagents/roadmap-manager.md`
    propose la mise à jour des tâches liées.
 7. **Rapport** : vérifications, violations, revue sécurité, conformité. Corriger ce qui est CRITIQUE.

@@ -40,8 +40,9 @@ tests: oui            # oui | non (« OK sans tests »)
 ## Modèle de données *(si utile)*
 - Schémas, migrations, contraintes
 
-## Décision d'architecture *(si utile)*
-- 2 ou 3 options avec leurs compromis · option recommandée + pourquoi (la plus simple si elle tient)
+## Décisions *(si utile)*
+- Décision : choix · source (`agent-project/<fichier>` ou réponse de l'utilisateur du JJ/MM)
+- À ajouter à `architecture.md` / `memory.md` (écrit en fin de feature) : …
 - Direction `ddd-lite` et nouvelle zone métier : résultat du test de décision
 
 ## Hypothèses et questions

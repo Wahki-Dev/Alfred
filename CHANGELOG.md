@@ -7,12 +7,17 @@ Format : une section par version publiée (tag git `vX.Y.Z`), la plus récente e
 **Comportement de l'agent**
 - Nouveau non-négociable « Hypothèses, confusion, arbitrage » (`AGENT.md`) : hypothèses listées,
   ambiguïté qui change le résultat → interprétations proposées et question posée, points flous ou
-  contradictoires signalés, 2 ou 3 options avec compromis pour un vrai choix de conception.
-- Workflow : une ambiguïté qui changerait le plan est tranchée avant de l'écrire ; les hypothèses
-  mineures sont écrites dans le plan et validées par le OK.
+  contradictoires signalés.
+- L'agent exécute, l'utilisateur décide : une décision d'architecture, d'arbitrage ou de découpage
+  technique que la demande, `agent-project/` et les règles du kit ne tranchent pas est posée à
+  l'utilisateur (2 ou 3 options, compromis, la plus simple signalée), jamais prise tacitement.
+- Workflow : nouvelle étape « Questions avant le plan » (ambiguïtés et décisions, en un seul message,
+  liste des décisions concernées) ; aucune question → plan direct. Les réponses structurantes sont
+  écrites dans `architecture.md` en fin de feature et ne sont plus reposées. Une décision non prévue
+  en cours d'implémentation impose un arrêt.
 - Template de plan : section « Hypothèses et questions » (remplace « Questions » et « Ambiguïtés à
-  trancher ») ; « Décision d'architecture » présente les options et leurs compromis.
-- Plan reviewer : hypothèse implicite et choix sans alternative signalés comme critiques.
+  trancher ») ; « Décision d'architecture » devient « Décisions », chacune avec sa source.
+- Plan reviewer : hypothèse implicite et décision structurante sans source signalées comme critiques.
 
 ## [1.0.0] — 2026-11-05
 
